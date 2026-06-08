@@ -1,0 +1,3 @@
+Notes: The conclusion for the multi maze map on greedy is a bit weird. It says it offers no structural guidance, but by virtue of being multi path, it should offer up more ways to reach the goal.
+
+In addition, there is inconsistency between the tables orderings of the algorithms. Check that later.

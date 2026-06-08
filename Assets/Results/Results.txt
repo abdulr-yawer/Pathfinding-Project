@@ -1,0 +1,15 @@
+Agent stats:
+Vision cone spread=180
+Vision length=10
+Speed=5
+Allow Diagonal=false
+In an open 60x40 map, where the agent is at (2,2), and the goal is at (56, 36), these were the results:
+
+=== LimitedKnowledge_Agent_0 (Limited Knowledge (E:Dijkstra, W:AStar)) Results ===
+Time to Goal: 20.22s
+Computation Time: 0.0000s
+Tiles Observed: 120
+Tiles Walked: 197
+Path Recalculations: 86
+Frontier Candidates Evaluated: 6546
+[LimitedKnowledge_Agent_0] Path recalculations: 86
